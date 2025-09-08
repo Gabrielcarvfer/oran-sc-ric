@@ -4,9 +4,9 @@ import signal
 from lib.xAppBase import xAppBase
 
 metric_to_unit = {
-    #"RSRP": "dBm",
-    #"RSRQ": "dB",
-    #"CQI": "-",
+    "RSRP": "dBm",
+    "RSRQ": "dB",
+    "CQI": "-",
     #"5QI1QoSflow.Rel.AbnormCallDuration": "-",
     #"5QI1QoSflow.Rel.Average.AbnormCallDuration": "ms",
     #"5QI1QoSflow.Rel.Average.NormCallDuration": "ms",
@@ -24,7 +24,7 @@ metric_to_unit = {
     #"CARR.WBCQIDist": "-",
     #"DRB.AirIfDelayDist": "-",
     #"DRB.AirIfDelayDl": "ms",
-    #"DRB.AirIfDelayUl": "ms",
+    "DRB.AirIfDelayUl": "ms",
     #"DRB.DelayDlNgranUeDist": "-",
     #"DRB.DelayUlNgranUeDist": "-",
     #"DRB.DelayUlNgranUeIncD1Dist": "-",
@@ -50,7 +50,7 @@ metric_to_unit = {
     #"DRB.PacketLossRateULDist": "-",
     #"DRB.PacketLossRateUl": "-",
     #"DRB.PacketLossRateUu": "-",
-    "DRB.PacketSuccessRateUlgNBUu": "-",#
+    #"DRB.PacketSuccessRateUlgNBUu": "-",#
     #"DRB.PdcpF1DelayDl": "0.1ms",
     #"DRB.PdcpPacketDropRateDl": "-",
     #"DRB.PdcpReordDelayUl": "ms",
@@ -67,10 +67,10 @@ metric_to_unit = {
     #"DRB.RelActNbr": "-",
     #"DRB.ResumeAtt": "-",
     #"DRB.ResumeSucc": "-",
-    #"DRB.RlcDelayUl": "ms",
+    "DRB.RlcDelayUl": "ms",
     #"DRB.RlcPacketDropRateDLDist": "-",
     "DRB.RlcPacketDropRateDl": "-",#
-    ##"DRB.RlcSduDelayDl": "0.1ms",#
+    "DRB.RlcSduDelayDl": "0.1ms",#
     #"DRB.RlcSduDelayDlDist": "-",
     #"DRB.RlcSduLatencyDl": "0.1ms",
     #"DRB.RlcSduLatencyDlDist": "-",
@@ -239,7 +239,7 @@ metric_to_unit = {
     #"RACH.PreambleB": "-",
     #"RACH.PreambleBCell": "-",
     #"RACH.PreambleDed": "-",
-    #"RACH.PreambleDedCell": "-",
+    "RACH.PreambleDedCell": "-",
     #"RACH.PreambleDist": "-",
     #"RRC.ConnEstabAtt": "-",
     #"RRC.ConnEstabFailCause": "-",
@@ -262,18 +262,18 @@ metric_to_unit = {
     #"RRU.MaxLayerUlMimo": "-",
     #"RRU.MaxPrbUsedDl": "-",
     #"RRU.MaxPrbUsedUl": "-",
-    #"RRU.PrbAvailDl": "-",#
-    #"RRU.PrbAvailUl": "-",#
-    #"RRU.PrbTotDl": "%",#
+    "RRU.PrbAvailDl": "-",#
+    "RRU.PrbAvailUl": "-",#
+    "RRU.PrbTotDl": "%",#
     #"RRU.PrbTotDlDist": "%",
     #"RRU.PrbTotDlMimo": "%",
     #"RRU.PrbTotSdmDl": "%",
     #"RRU.PrbTotSdmUl": "%",
-    #"RRU.PrbTotUl": "%",#
+    "RRU.PrbTotUl": "%",#
     #"RRU.PrbTotUlDist": "%",
     #"RRU.PrbTotUlMimo": "%",
-    #"RRU.PrbUsedDl": "-",
-    #"RRU.PrbUsedUl": "-",
+    "RRU.PrbUsedDl": "-",
+    "RRU.PrbUsedUl": "-",
     #"SM.MaxPDUSessionSetupReq": "-",
     #"SM.MeanPDUSessionSetupReq": "-",
     #"SM.PDUSessionSetupFail": "-",
